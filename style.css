@@ -1,0 +1,86 @@
+body{
+    background-color: rgb(255, 210, 210);
+}
+.margen {
+    background-color: rgb(255, 0, 119);
+    font-family: cursive;
+    font-size: 20px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px 20px;
+    border: dotted 4px black;
+    width: 250px;
+}
+
+.texto {
+    background-color: rgb(255, 0, 200);
+    font-family: cursive;
+    font-size: 20px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 20px 20px;
+    border: dotted 4px black;
+    width: 250px;
+}
+
+#fondo {
+    background-color: rgb(208, 237, 237);
+    font-size: 50px;
+    margin: 20px auto;
+    text-align: center;
+    height: 275px;
+    width: 275px;
+    background-image: url("snoopy.png");
+    background-size:300px 300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 50px 50px;
+    border: dashed 5px black;
+}
+
+.texto1 {
+    background-color: rgb(193, 103, 232);
+    font-family: cursive;
+    font-size: 20px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 20px 20px;
+    border: dotted 4px black;
+    width: 250px;
+}
+
+#fondo1 {
+    background-color: rgb(72, 185, 185);
+    font-size: 50px;
+    margin: 20px auto;
+    text-align: center;
+    height: 275px;
+    width: 275px;
+    background-image: url("snoopy2.png");
+    background-size:300px 300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 50px 50px;
+    border: dashed 5px black;
+}
+
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+.links {
+    text-decoration: none;
+    font-family: cursive;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(100, 100, 100);
+    border-radius: 10px;
+    padding: 10px;
+}    
+
+.texto2 {
+    font-family: serif;
+    margin: 10px auto;
+    text-align: center;
+}
